@@ -1,0 +1,23 @@
+# Виртуальные окружения
+venv/
+venv311/
+.venv/
+env/
+
+# Векторная БД (генерируется через indexer.py)
+backend/chroma_db/
+
+# Данные Библии (скачиваются автоматически)
+backend/data/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDE
+.vscode/
+.idea/
+*.swp
